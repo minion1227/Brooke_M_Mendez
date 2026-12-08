@@ -81,7 +81,7 @@ export type Certification = {
 
 export const profile = {
   name: 'Brooke A. Mendez',
-  headline: 'Senior Data Scientist · Machine Learning Engineer · AI/ML Engineer',
+  headline: 'Senior Data Scientist · AI/ML Engineer',
   /** Shown in the Contact section beside the pin icon. */
   location: 'West Palm Beach, FL 32935',
   /**
