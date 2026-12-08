@@ -81,7 +81,7 @@ export type Certification = {
 
 export const profile = {
   name: 'Brooke A. Mendez',
-  headline: 'Senior Data Scientist & Machine Learning Engineer',
+  headline: 'Senior Data Scientist · Machine Learning Engineer · AI/ML Engineer',
   /** Shown in the Contact section beside the pin icon. */
   location: 'West Palm Beach, FL 32935',
   /**
@@ -96,7 +96,7 @@ export const profile = {
     country: 'US',
   },
   tagline:
-    'Data scientist and ML engineer with 8+ years building data products, predictive models, Generative AI applications, and production analytics systems — from data preparation and feature engineering through evaluation, deployment, and monitoring.',
+    'Senior Data Scientist and AI/ML Engineer with 8+ years building predictive models, analytics systems, and generative AI applications — from feature engineering and model evaluation through deployment and monitoring.',
   email: 'dezmenbro@outlook.com',
   /** Shown in the Contact section as a tel: link. Set to null to hide it. */
   phone: '+1(321)-615-1737' as string | null,
@@ -108,7 +108,7 @@ export const profile = {
   /** Save your headshot as public/avatar.jpg. Hidden until the file exists. */
   avatar: '/avatar.jpg' as string | null,
   seoDescription:
-    'Brooke A. Mendez — Senior Data Scientist and Machine Learning Engineer with 8+ years building data products, predictive models, Generative AI and RAG applications, and production analytics systems with Python, SQL, Spark, Databricks, and AWS.',
+    'Brooke A. Mendez — Senior Data Scientist and AI/ML Engineer with 8+ years building predictive models, analytics systems, and generative AI applications, including LLM and RAG systems, with Python, SQL, Spark, Databricks, and AWS.',
 };
 
 export const socials: Social[] = [
@@ -119,9 +119,9 @@ export const socials: Social[] = [
 /* ── About ─────────────────────────────────────────────────────────────── */
 
 export const about: string[] = [
-  'I’m a data scientist and machine learning engineer with more than eight years of experience building data products, predictive models, Generative AI applications, and production analytics systems. My day-to-day tools are Python, SQL, Spark, Databricks, and AWS, with Scikit-learn, TensorFlow, and LangChain on the modeling side.',
-  'Most of my recent work is in Generative AI: LLM applications built on retrieval-augmented generation, semantic search, and embeddings, and the evaluation work behind them — improving retrieval quality, response quality, and latency. Before that I built predictive models for government and enterprise AI platforms, Snowflake and AWS data pipelines for business intelligence, and product analytics for feature launches.',
-  'I work across the full ML lifecycle — from data preparation and feature engineering through evaluation, deployment, and monitoring — and care just as much about the stakeholder-facing analytics that make a model useful to the people relying on it.',
+  'I’m a senior data scientist and AI/ML engineer with more than eight years of combined experience building predictive models, analytics systems, and generative AI applications. My day-to-day tools are Python, SQL, Spark, Databricks, and AWS, with Scikit-learn, PyTorch, TensorFlow, and LangChain on the modeling side.',
+  'Most of my recent work is in generative AI: LLM and RAG systems for question answering and summarization, built on LangChain, embeddings, and vector search. I improve retrieval quality, LLM response quality, and latency through prompt iteration, vector-search tuning, and evaluation. Before that I built predictive models for government and enterprise AI platforms, Snowflake and AWS data pipelines for business intelligence, and product analytics for feature launches.',
+  'I work across the full ML lifecycle — feature engineering, model evaluation, deployment, and monitoring — and care just as much about the stakeholder-facing analytics that make a model useful to the people relying on it.',
 ];
 
 /* ── Experience ────────────────────────────────────────────────────────── */
@@ -144,11 +144,11 @@ export const experience: Experience[] = [
       href: 'https://allwyncorp.com',
     },
     highlights: [
-      'Developed LLM-powered citizen-service applications using RAG and LangChain, reducing manual knowledge-retrieval effort by 8% and improving response time by 6%.',
-      'Built semantic-search and NLP pipelines for question answering, document summarization, and conversational AI using embedding models and vector-search workflows.',
+      'Engineered LLM-powered citizen service applications with LangChain and RAG, reducing manual knowledge-retrieval effort by 8% and improving response time by 6%.',
+      'Built embedding and vector-search pipelines to support semantic search, question answering, document summarization, and conversational AI.',
       'Designed Python, Spark, Databricks, and AWS pipelines processing approximately 500 GB of structured and unstructured data per day for downstream analytics and AI workflows.',
-      'Evaluated and tuned retrieval and LLM application quality through prompt iteration, vector-search optimization, semantic relevance checks, and evaluation frameworks, achieving 4.5% lower latency and 12% higher measured accuracy.',
-      'Partnered with engineering and product teams to deploy production-grade AI services and improve reliability, automation, and end-user support workflows.',
+      'Evaluated and tuned RAG pipelines using prompt iteration, vector-search optimization, and semantic relevance checks, achieving 4.5% lower latency and 12% higher measured accuracy.',
+      'Worked with engineering and product teams to deploy AI services and improve reliability, automation, and support workflows.',
     ],
     tech: ['LLMs', 'RAG', 'LangChain', 'Semantic Search', 'LLM Evaluation', 'Databricks', 'AWS'],
   },
@@ -170,7 +170,7 @@ export const experience: Experience[] = [
     type: 'Remote',
     project: { name: 'Embedded AI & Intelligence Platform', href: 'https://prnewswire.com' },
     highlights: [
-      'Developed predictive analytics and machine-learning models for government AI platforms using Python, SQL, and Scikit-learn, improving prediction accuracy by 7% over baseline models.',
+      'Engineered predictive ML models for government AI platforms with Python, SQL, and Scikit-learn, improving prediction accuracy by 7% over baseline models.',
       'Built scalable ETL pipelines and automated data workflows for large structured and unstructured datasets supporting analytics and model development.',
       'Applied NLP, statistical analysis, feature engineering, cross-validation, and model evaluation techniques to improve operational intelligence and citizen-outcome predictions.',
       'Designed Tableau and Power BI dashboards for KPI tracking, real-time analytics, and executive reporting.',
@@ -187,8 +187,8 @@ export const experience: Experience[] = [
     type: 'Remote',
     project: { name: 'Hypergiant CommandCenter Platform', href: 'https://hypergiant.com' },
     highlights: [
-      'Developed predictive analytics and machine-learning models for enterprise AI applications using Python and Scikit-learn.',
-      'Analyzed large-scale structured and unstructured datasets, performed feature engineering, and translated model outputs into operational business insights.',
+      'Built predictive ML models for enterprise AI applications using Python and Scikit-learn.',
+      'Engineered features from large structured and unstructured datasets and translated model outputs into operational insights.',
       'Built automated ETL pipelines and data workflows using SQL, Airflow, and cloud analytics tools, reducing manual reporting effort by 3%.',
       'Developed Snowflake data models and AWS ingestion pipelines using S3 and Redshift to support scalable business-intelligence reporting.',
       'Managed Docker-based data services and Kubernetes workloads for analytics applications and created dashboards for real-time operational monitoring.',
@@ -207,7 +207,7 @@ export const experience: Experience[] = [
       href: 'https://airtable.com',
     },
     highlights: [
-      'Analyzed user-interaction data for the Gallery View and Kanban View feature launches to identify product-adoption and engagement trends.',
+      'Analyzed user-interaction data for Gallery View and Kanban View feature launches to identify product-adoption and engagement trends.',
       'Built SQL dashboards to monitor feature adoption, retention, engagement, and workflow-usage metrics.',
       'Performed exploratory data analysis using Python and Tableau and delivered KPI reports and analytical insights to product and business teams.',
     ],
@@ -251,9 +251,9 @@ export const projects: Project[] = [
     image: '/projects/allwyn.jpg',
     href: 'https://allwyncorp.com',
     blurb:
-      'RAG-based question answering, summarization, and semantic search for citizen-service support workflows, tuned through prompt optimization and LLM and retrieval evaluation.',
+      'RAG-based question answering, summarization, semantic search, prompt optimization, and LLM/retrieval evaluation for production support workflows.',
     description:
-      'Part of the Allwyn Digital Modernization Platform. I built LLM-powered applications with RAG and LangChain, semantic-search and NLP pipelines for question answering and document summarization, and the Python / Spark / Databricks / AWS pipelines that processed roughly 500 GB of structured and unstructured data a day. Prompt iteration, vector-search optimization, semantic relevance checks, and evaluation frameworks raised measured accuracy while cutting latency.',
+      'Part of the Allwyn Digital Modernization Platform. I engineered LLM-powered applications with LangChain and RAG, embedding and vector-search pipelines for semantic search, question answering, and document summarization, and the Python / Spark / Databricks / AWS pipelines that processed roughly 500 GB of structured and unstructured data a day. Prompt iteration, vector-search optimization, and semantic relevance checks raised measured accuracy while cutting latency.',
     year: '2024 — 2026',
     tags: ['LLMs', 'RAG', 'LangChain', 'Semantic Search', 'LLM Evaluation', 'Databricks', 'AWS'],
     metrics: [
@@ -270,7 +270,7 @@ export const projects: Project[] = [
     image: '/projects/cardinality.jpg',
     href: 'https://prnewswire.com',
     blurb:
-      'Government predictive intelligence — Python and SQL machine-learning workflows combining structured and unstructured data, NLP, and executive BI reporting.',
+      'Government predictive intelligence — Python/SQL machine-learning workflows combining structured and unstructured data, statistical analysis, NLP, feature engineering, model evaluation, and executive BI reporting.',
     description:
       'Built predictive models with Python, SQL, and Scikit-learn that beat baseline accuracy, using NLP, statistical analysis, feature engineering, cross-validation, and model evaluation to improve citizen-outcome predictions. Built the ETL pipelines and automated workflows behind them, delivered Tableau and Power BI dashboards for KPI tracking and executive reporting, and deployed the work with AWS, Docker, Airflow, Snowflake, and Kubernetes.',
     year: '2020 — 2022',
@@ -287,7 +287,7 @@ export const projects: Project[] = [
     image: '/projects/hypergiant.jpg',
     href: 'https://hypergiant.com',
     blurb:
-      'Enterprise analytics platform — ML-driven analytics on Snowflake data models, with AWS S3 and Redshift ingestion, Airflow orchestration, and containerized services on Kubernetes.',
+      'Enterprise analytics platform — ML-driven analytics, Snowflake data models, AWS S3/Redshift ingestion, Airflow orchestration, containerized services, and Kubernetes-based deployment.',
     description:
       'Developed predictive models with Python and Scikit-learn, performed feature engineering, and translated model outputs into operational business insights. Built the data layer behind them — automated ETL workflows with SQL and Airflow, Snowflake data models, and AWS ingestion pipelines on S3 and Redshift for business-intelligence reporting — and ran the analytics services on Docker and Kubernetes, with dashboards for real-time operational monitoring.',
     year: '2018 — 2020',
@@ -334,22 +334,23 @@ export const skills: SkillGroup[] = [
     ],
   },
   {
-    category: 'Generative AI & NLP',
+    category: 'AI/ML Engineering',
     items: [
-      'LLMs',
-      'RAG',
+      'LLM Applications',
+      'RAG Pipelines',
+      'LangChain',
+      'OpenAI APIs',
       'Embeddings',
       'Vector Databases',
       'Semantic Search',
       'Prompt Engineering',
-      'OpenAI APIs',
-      'LangChain',
+      'NLP',
       'Question Answering',
       'Document Summarization',
     ],
   },
   {
-    category: 'AI & Model Evaluation',
+    category: 'AI & ML Evaluation',
     items: [
       'LLM Evaluation',
       'Retrieval Evaluation',
@@ -385,8 +386,8 @@ export const skills: SkillGroup[] = [
       'AWS',
       'Docker',
       'Kubernetes',
-      'REST APIs',
       'FastAPI',
+      'REST APIs',
       'Model Deployment',
       'Model Monitoring',
     ],
